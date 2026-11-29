@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <title>Reittihaku</title>
+
+    <!-- Leaflet-karttakirjasto -->
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <style>
+        #map {
+            height: 500px;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Reittihaku Karaporttiin</h1>
+
+    <form id="routeForm">
+        <label for="address">Lähtöosoite:</label>
+        <input id="address" type="text"
+               placeholder="Kirjoita osoitteesi" required>
+
+        <button type="submit">Hae reitti</button>
+    </form>
+
+    <div id="routeInfo"></div>
+
+    <div id="map"></div>
+
+    <!-- Leaflet -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Reitin piirtämiseen tarvittava lisäosa -->
+    <script src="Polyline.encoded.js"></script>
+
+    <!-- Oma JavaScript -->
+    <script src="Kotitehtävä5.7.js"></script>
+
+</body>
+</html>
